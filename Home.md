@@ -1,5 +1,7 @@
 # Heading 1
 
+insert my image 
+
 ## Heading 2
 
 | col1 | col2| col3 |
@@ -16,3 +18,5 @@
 
 
 Welcome to the hub wiki!
+[ladeonas@yahoo.co.uk](mailto:ladeonas@yahoo.co.uk)
+
