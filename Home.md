@@ -8,7 +8,7 @@
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://github.com/Lardeey/hub/blob/6deb6e3c77621b381a35fdbb7298d288a1c91454/money.png" style="width:100%;">
       </a>
 </div>
 
