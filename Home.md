@@ -30,5 +30,5 @@
 
 ## Contact Details
 
-![insert my image ](https://github.com/Lardeey/hub/blob/905700820eb12e5b87832763a32b8b6a99d4e2da/Lade%20Ajayi.jpg)
+![insert my image ](https://github.com/Lardeey/hub/blob/02c836160c0d9453cf099ff3ddfc0da50542dcef/trophy.png)
 
