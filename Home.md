@@ -20,3 +20,5 @@
 Welcome to the hub wiki!
 [ladeonas@yahoo.co.uk](mailto:ladeonas@yahoo.co.uk)
 
+![insert my image ](https://github.com/Lardeey/hub/blob/905700820eb12e5b87832763a32b8b6a99d4e2da/Lade%20Ajayi.jpg)
+
